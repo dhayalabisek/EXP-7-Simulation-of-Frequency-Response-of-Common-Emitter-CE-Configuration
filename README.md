@@ -11,7 +11,6 @@ Procedure
 5.	Save the file by giving an appropriate file name. 
 6.	Click on the Run option → Advanced → select AC Analysis → enter the required amplitude, time delay and step-time values. 
 7.	Click on the Run option → open the Simulation Window → place the probe to obtain the output graph. 
-Circuit Diagram
 
 
 
@@ -20,6 +19,7 @@ Circuit Diagram
 The circuit is designed in LTspice as shown in the record.
 Observation / Output
 
+<img width="1600" height="1434" alt="image" src="https://github.com/user-attachments/assets/8d7525c6-e7f5-4bb1-a293-90a6fe5bd437" />
 
 
 The frequency-response graph is obtained from the LTspice simulation window by placing the probe at the required output node.
