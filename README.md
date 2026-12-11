@@ -17,6 +17,7 @@ Procedure
 
 
 The circuit is designed in LTspice as shown in the record.
+
 Observation / Output
 
 <img width="1600" height="1434" alt="image" src="https://github.com/user-attachments/assets/8d7525c6-e7f5-4bb1-a293-90a6fe5bd437" />
